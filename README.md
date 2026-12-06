@@ -28,12 +28,3 @@ Welcome to my GitHub! I'm a developer dedicated to building efficient, scalable,
   <img alt="Swagger" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" style="padding: 5px;" />
   <img alt="Postman" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" style="padding: 5px;" />      
 </p>
-
----
-
-## 📊 Statistics  
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=zbrdarovski&show_icons=true&theme=radical" alt="GitHub Stats" height="180px" style="margin: 0 10px;" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zbrdarovski&layout=compact&theme=radical" alt="Top Languages" height="180px" style="margin: 0 10px;" />
-</p>
